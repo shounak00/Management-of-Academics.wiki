@@ -51,6 +51,6 @@ This section is the extra curricular Activity section where students can choose 
 
 # **Implementation**
 
-The plan of implementation is to check 
+
 
 
