@@ -11,25 +11,34 @@ This project has no business goals. It’s idea of implementation is for communi
 
 # **Contents** 
 
-### **1. Course Details**
+### **Course Details**
 Contains description of all type of courses of a department. It includes details of Professors who will be taking resource also will contain the history of previous professors who took the courses and resource.
 
-### **2. Semester Details**
+### **Semester Details**
 it's an all in out semester details of a department. Also it will redirect to course portal at each semester. For open credit department it will only contain course details and personalized student accounts can redirect to their semester on what courses they took in.
 
-### **3. Result Details**
+### **Result Details**
 Contains all previous result details of a student. Can be viewed by student whenever they want. Also professors can check the result of the students of the semester they took their class.
 
-### **4. Student Details**
+### **Student Details**
 Contains a student details. The basic details they entered while admitting into university. Also contains their CV and a portfolio tab where they can showcase their talent.
 
-### **5. Discussion Portal**
+### **Discussion Portal**
 A discussion portal for students and teachers to discuss important and interesting topics also sharing resources and research among themselves.
-6. Support Section
-7. CGPA calculator
-8) In course Details
-9) Noticeboard
-10) Research Paper portal
+### **Support Section**
+It's a section where users can report problem they are facing where a list of reports will come into admin's messagebox. Which will be forwarded to the developer.
+
+### **Result calculator** 
+Merely a Calculator to calculate results.
+
+### **In-course Details**
+It contains details of all type of In-course marks and assignments. Also containing lab reports and assignments. This is a portal where students can submit their assignments and lab report. And teachers can download those assignments and lab reports. 
+
+### **Noticeboard**
+Important notices related to the department.
+
+### **Research Paper portal**
+The portal contains all details 
 11) Online Library
 12) Extra Curricular Activity Section
 13) Sports Section
