@@ -47,7 +47,10 @@ This is a section where users can get access to online library related to course
 This section is the extra curricular Activity section where students can choose what activity will interest them. it contains sports content both indoor outdoor, Gaming, cultural etc. Also showcases the work of students.
 
 **_Note: Contents can be updated anytime as per requirement of developers and client_**
+
+
 # **Implementation**
 
+The plan of implementation is to check 
 
 
