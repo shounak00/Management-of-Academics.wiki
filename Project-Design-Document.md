@@ -11,18 +11,19 @@ This project has no business goals. It’s idea of implementation is for communi
 
 # **Contents** 
 
-**1. Course Details**
+### **1. Course Details**
 Contains description of all type of courses of a department. It includes details of Professors who will be taking resource also will contain the history of previous professors who took the courses and resource.
 
-****2. Semester Details****
+### **2. Semester Details**
 it's an all in out semester details of a department. Also it will redirect to course portal at each semester. For open credit department it will only contain course details and personalized student accounts can redirect to their semester on what courses they took in.
 
-**3. Result Details**
+### **3. Result Details**
 Contains all previous result details of a student. Can be viewed by student whenever they want. Also professors can check the result of the students of the semester they took their class.
-**4. Student Details**
+
+### **4. Student Details**
 Contains a student details. The basic details they entered while admitting into university. Also contains their CV and a portfolio tab where they can showcase their talent.
 
-**5. Discussion Portal**
+### **5. Discussion Portal**
 A discussion portal for students and teachers to discuss important and interesting topics also sharing resources and research among themselves.
 6. Support Section
 7. CGPA calculator
