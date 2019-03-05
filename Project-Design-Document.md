@@ -38,11 +38,15 @@ It contains details of all type of In-course marks and assignments. Also contain
 Important notices related to the department.
 
 ### **Research Paper portal**
-The portal contains all details 
-11) Online Library
-12) Extra Curricular Activity Section
-13) Sports Section
+The portal contains all details of research paper conducted by students of the institute. 
+### **Online Library**
+This is a section where users can get access to online library related to courses. Also students can re track previous research related to their topics.
 
+
+### **Extra Curricular Activity Section**
+This section is the extra curricular Activity section where students can choose what activity will interest them. it contains sports content both indoor outdoor, Gaming, cultural etc. Also showcases the work of students.
+
+**_Note: Contents can be updated anytime as per requirement of developers and client_**
 # **Implementation**
 
 
