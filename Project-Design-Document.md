@@ -21,10 +21,10 @@ it's an all in out semester details of a department. Also it will redirect to co
 Contains all previous result details of a student. Can be viewed by student whenever they want. Also professors can check the result of the students of the semester they took their class. It is there to help if there's a case of lost results. It will help authority to recover result. Also it will help students to give a better view on his academic prospects.
 
 ### **Student Details**
-Contains a student details. The basic details they entered while admitting into university. Also contains their CV and a portfolio tab where they can showcase their talent.
+Contains a student details. The basic details they entered while admitting into university. Also contains their CV and a portfolio tab where they can showcase their talent. It will contain all important details and also the works and papers done by students. 
 
 ### **Discussion Portal**
-A discussion portal for students and teachers to discuss important and interesting topics also sharing resources and research among themselves.
+A discussion portal for students and teachers to discuss important and interesting topics also sharing resources and research among themselves. This sector is for research purpose and helping users more academically.
 
 ### **Support Section**
 It's a section where users can report problem they are facing where a list of reports will come into admin's message box. Which will be forwarded to the developer.
