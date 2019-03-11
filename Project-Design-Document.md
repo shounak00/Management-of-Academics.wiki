@@ -30,16 +30,16 @@ A discussion portal for students and teachers to discuss important and interesti
 It's a section where users can report problem they are facing where a list of reports will come into admin's message box. Which will be forwarded to the developer.
 
 ### **Result calculator** 
-Merely a Calculator to calculate results.
+Merely a Calculator to calculate results. It will ask user to put input of credit hours and total credit and calculate them their result.
 
 ### **In-course Details**
 It contains details of all type of In-course marks and assignments. Also containing lab reports and assignments. This is a portal where students can submit their assignments and lab report. And teachers can download those assignments and lab reports. 
 
 ### **Noticeboard**
-Important notices related to the department.
+Important notices related to the department. This is like news book of each academic institution which will provide much clearer view on activities around the universities.
 
 ### **Research Paper portal**
-The portal contains all details of research paper conducted by students of the institute. 
+The portal contains all details of research paper conducted by students of the institute. Here all documented papers that were published by students of institution will be stored for online reading. So that upcoming researcher can seek knowledge from it.
 
 ### **Online Library**
 This is a section where users can get access to online library related to courses. Also students can re track previous research related to their topics.
