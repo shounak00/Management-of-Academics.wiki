@@ -58,5 +58,7 @@ We are suppose to make an online platform. So it is easier to keep track.
 
 **Firstly,** we are working on designing our project. That requires designing Database , UI and features. 
 
+ 
+**_Note: Implementation ways will be updated once we start working on project._**
 
 
