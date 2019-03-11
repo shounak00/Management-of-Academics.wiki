@@ -25,6 +25,7 @@ Contains a student details. The basic details they entered while admitting into 
 
 ### **Discussion Portal**
 A discussion portal for students and teachers to discuss important and interesting topics also sharing resources and research among themselves.
+
 ### **Support Section**
 It's a section where users can report problem they are facing where a list of reports will come into admin's message box. Which will be forwarded to the developer.
 
@@ -39,6 +40,7 @@ Important notices related to the department.
 
 ### **Research Paper portal**
 The portal contains all details of research paper conducted by students of the institute. 
+
 ### **Online Library**
 This is a section where users can get access to online library related to courses. Also students can re track previous research related to their topics.
 
