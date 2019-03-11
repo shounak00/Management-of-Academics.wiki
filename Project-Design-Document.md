@@ -27,7 +27,7 @@ Contains a student details. The basic details they entered while admitting into 
 A discussion portal for students and teachers to discuss important and interesting topics also sharing resources and research among themselves. This sector is for research purpose and helping users more academically.
 
 ### **Support Section**
-It's a section where users can report problem they are facing where a list of reports will come into admin's message box. Which will be forwarded to the developer.
+It's a section where users can report problem they are facing where a list of reports will come into admin's message box. Which will be forwarded to the developer. This section will provide users a way to contact admins to state their problems what they are facing while using our project.
 
 ### **Result calculator** 
 Merely a Calculator to calculate results. It will ask user to put input of credit hours and total credit and calculate them their result.
