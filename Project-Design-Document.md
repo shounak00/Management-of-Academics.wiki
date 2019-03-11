@@ -6,7 +6,7 @@ The students, teachers and the collaborators are the target customer for our por
 
 An Academics management system can help students in numerous ways, but it’s advantages are not merely limited to them. Teachers, Management and parents can benefit from our project. The online System can handle multitude of processes. This portal enables you to stay focus on your students and boost enrollment by minimizing complex and tedious problems. It can make more and innovation and entrepreneurship talents stand out.
 
-This project has no business goals. It’s idea of implementation is for community purpose only.
+This project has no business goals. It’s idea of implementation is for community purpose only. Target audience are persons who are related to academic fields.
 
 
 # **Contents** 
