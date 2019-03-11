@@ -52,5 +52,9 @@ This section is the extra curricular Activity section where students can choose 
 # **Implementation**
 
 
+We are suppose to make an online platform. So it is easier to keep track.
+
+**Firstly,** we are working on designing our project. That requires designing Database , UI and features. 
+
 
 
