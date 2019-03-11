@@ -1,6 +1,6 @@
 # **Vision**
 
-Management of Academics is a project To create an efficient Academic System for Community
+Management of Academics is a project to create an efficient Academic System for Community
  
 The students, teachers and the collaborators are the target customer for our portal. Now-a-days the biggest trend is that people want to capture more information at the time. That’s where people can easily find information by using our portal.
 
