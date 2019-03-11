@@ -42,7 +42,7 @@ Important notices related to the department. This is like news book of each acad
 The portal contains all details of research paper conducted by students of the institute. Here all documented papers that were published by students of institution will be stored for online reading. So that upcoming researcher can seek knowledge from it.
 
 ### **Online Library**
-This is a section where users can get access to online library related to courses. Also students can re track previous research related to their topics.
+This is a section where users can get access to online library related to courses. Also students can re track previous research related to their topics. This will contain the special library of books that are bought by university to provide students necessary resources on their academic progress.
 
 
 ### **Extra Curricular Activity Section**
