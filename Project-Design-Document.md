@@ -12,13 +12,13 @@ This project has no business goals. It’s idea of implementation is for communi
 # **Contents** 
 
 ### **Course Details**
-Contains description of all type of courses of a department. It includes details of Professors who will be taking resource also will contain the history of previous professors who took the courses and resource.
+Contains description of all type of courses of a department. It includes details of Professors who will be taking resource also will contain the history of previous professors who took the courses and resource. It will also keep details of courses and redirect to the link of resources and tutorials related to courses. Resources are core material here we might need to keep them updated upon the need of users.
 
 ### **Semester Details**
-it's an all in out semester details of a department. Also it will redirect to course portal at each semester. For open credit department it will only contain course details and personalized student accounts can redirect to their semester on what courses they took in.
+it's an all in out semester details of a department. Also it will redirect to course portal at each semester. For open credit department it will only contain course details and personalized student accounts can redirect to their semester on what courses they took in. It will help students gain more knowledge and preparation on what he is going to study next semester. And keep track what is gonna best for implementing best interest of his career.
 
 ### **Result Details**
-Contains all previous result details of a student. Can be viewed by student whenever they want. Also professors can check the result of the students of the semester they took their class.
+Contains all previous result details of a student. Can be viewed by student whenever they want. Also professors can check the result of the students of the semester they took their class. It is there to help if there's a case of lost results. It will help authority to recover result. Also it will help students to give a better view on his academic prospects.
 
 ### **Student Details**
 Contains a student details. The basic details they entered while admitting into university. Also contains their CV and a portfolio tab where they can showcase their talent.
