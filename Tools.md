@@ -78,7 +78,7 @@ The main aim is to isolate each unit of the system to identify, analyze and fix 
 
 ### Disadvantages
 
-- simple
+- simplified
 
 ## NUnit
 
