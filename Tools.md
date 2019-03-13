@@ -196,7 +196,7 @@ The code was originally written in Ruby, with some parts later rewritten in Go, 
 
 It follows an open-core development model where the core functionality is released under an open source (MIT) license while the additional functionality is under a proprietary license.
 
-#Why use Gitlab
+# Why use Gitlab
 
 - Free CI/CD pipeline included
 
