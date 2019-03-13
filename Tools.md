@@ -1,10 +1,10 @@
-#IDE(Integrated development environment)
+# IDE(Integrated development environment)
 
 An integrated development environment (IDE) is a software application that provides comprehensive facilities to computer programmers for software development. An IDE normally consists of a source code editor, build automation tools, and a debugger.
 
 IDEs may provide advanced support for code search: in order to find class and function declarations, usages, variable and field read/write, etc. IDEs can use different kinds of user interface for code search, for example form-based widgets and natural-language based interfaces.
 
-#IDE's
+# IDE's
 - Code blocks
 - Net beans
 - Android stdio
@@ -25,7 +25,7 @@ Unit testing, a testing technique using which individual modules are tested to d
 
 The main aim is to isolate each unit of the system to identify, analyze and fix the defects.
 
-#Unit Testing - Advantages:
+# Unit Testing - Advantages:
 - Reduces Defects in the Newly developed features or reduces bugs when changing the existing functionality.
 
 - Reduces Cost of Testing as defects are captured in very early phase.
@@ -35,7 +35,7 @@ The main aim is to isolate each unit of the system to identify, analyze and fix 
 - Unit Tests, when integrated with build gives the quality of the build as well.
 
 
-#Tools
+# Tools
 
 - xUnit
 - JUnit
@@ -43,32 +43,32 @@ The main aim is to isolate each unit of the system to identify, analyze and fix 
 - TestNG
 
 
-##xUnit
+## xUnit
 
-###Advantages
+### Advantages
 - It Free, open source, community-focused unit testing tool for the .NET Framework
 - These frameworks derive their structure and functionality from Smalltalk’s SUnit. Following its introduction in Smalltalk, the framework was ported to Java and it gained wide popularity
 - Works with CodeRush, TestDriven.NET, ReSharper and Xamarin.
 
-###Disadvantages
+### Disadvantages
 - XUnit does not appear to have explicit built-in support for external data source-based testing.
 
-##JUnit
+## JUnit
 
-###Advantages
+### Advantages
 - Programmers become more productive
 - Increase the Quality of the developed code.
 - Easily run regression tests, i.e. run your tests again and again.
 - You could write the tests before writing the code.
 - Can be composed into a hierarchy of test suits.
 
-###Disadvantages
+### Disadvantages
 
 - JUnit has disadvantages in different testing areas, a major one being that it can only run tests on one JVM (Java virtual machine).
 
-##TestNG
+## TestNG
 
-###Advantages
+### Advantages
 - It gives the facility to produce HTML Reports of implementation.
 - Annotation have made testers life easier.
 - Test case can be Prioritized and Grouped more easily.
@@ -76,13 +76,13 @@ The main aim is to isolate each unit of the system to identify, analyze and fix 
 - Logs can be generated.
 - It makes Data Parameterization possible.
 
-###Disadvantages
+### Disadvantages
 
 - simple
 
-##NUnit
+## NUnit
 
-###Advantages
+### Advantages
 - fast
 - test isolation
 - environment isolation - use Mock Object-s
@@ -94,14 +94,14 @@ development process becomes more flexible.
 - Unnecessary Unit Tests can lead to considerably high maintenance cost to your overall project.
 
 
-##Others:
+## Others:
 
 Some language has built in support on unit testing like Python, Matlab , Apex , Ruby, Rust and D. In built in support it is easier to develop the project and complete unit testing at same interface.
 Disadvantage would be not being to do developing efficiently.
 
 
 
-#Introduction
+# Introduction
 In software engineering, Continuous Integration (CI) is the practice of merging all developer working copies to a shared mainline several times a day.Continuous Integration (CI) is a development practice that requires developers to integrate code. Grady Booch first proposed the term CI in his 1991 method, although he did not advocate integrating several times a day. Extreme programming (XP) adopted the concept of CI and did advocate integrating more than once per day – perhaps as many as tens of times per day. 
 
 #Advantages
