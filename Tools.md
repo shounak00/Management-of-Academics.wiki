@@ -12,7 +12,7 @@ IDEs may provide advanced support for code search: in order to find class and fu
 - XAMP
 - Intellij
 
-#Reasons of using these IDE
+# Reasons of using these IDE
 - Our members are familiar with these and will be able to work fluently on them.
 - Increased Efficiency – faster coding with less effort
 - Collaboration – A group of programmers can easily work together within an IDE
@@ -20,7 +20,7 @@ IDEs may provide advanced support for code search: in order to find class and fu
 
 
 
-#Introduction
+# Introduction
 Unit testing, a testing technique using which individual modules are tested to determine if there are any issues by the developer himself. It is concerned with functional correctness of the standalone modules.
 
 The main aim is to isolate each unit of the system to identify, analyze and fix the defects.
@@ -104,7 +104,7 @@ Disadvantage would be not being to do developing efficiently.
 # Introduction
 In software engineering, Continuous Integration (CI) is the practice of merging all developer working copies to a shared mainline several times a day.Continuous Integration (CI) is a development practice that requires developers to integrate code. Grady Booch first proposed the term CI in his 1991 method, although he did not advocate integrating several times a day. Extreme programming (XP) adopted the concept of CI and did advocate integrating more than once per day – perhaps as many as tens of times per day. 
 
-#Advantages
+# Advantages
 - Integration bugs are detected early and are easy to track down due to small change sets. This saves both time and money over the lifespan of a project.
 - Avoids last-minute chaos at release dates, when everyone tries to check in their slightly incompatible versions
 - When unit tests fail or a bug emerges, if developers need to revert the codebase to a bug-free state without debugging, only a small number of changes are lost (because integration happens frequently)
@@ -116,7 +116,7 @@ With continuous automated testing benefits can include:
 - Immediate feedback on system-wide impact of local changes
 - Software metrics generated from automated testing and CI (such as metrics for code coverage, code complexity, and feature completeness) focus developers on developing functional, quality code, and help develop momentum in a team
 
-#Tools
+# Tools
 - TeamCity
 - Travis
 - Jenkins
@@ -124,7 +124,7 @@ With continuous automated testing benefits can include:
 - Gitlab
 
 
-##GitLab CI
+## GitLab CI
 
 ### Advantages:
 -  It is an integral part of the open-source Rails project GitLab and a free hosted service.
@@ -134,7 +134,7 @@ With continuous automated testing benefits can include:
 ### Disadvantages:
 -  GitLab is open core and anyone can contribute changes directly to the codebase.
 
-##Jenkins
+## Jenkins
 
 ### Advantages:
 - Jenkins is an open-source CI tool written in Java.
@@ -148,7 +148,7 @@ With continuous automated testing benefits can include:
 - Configuration is a bit confusing.
 - Errors messages are not very clear about what went wrong.
 
-##Tarvis
+## Tarvis
 
 ### Advantages:
 - Comes with free cloud-based hosting that requires no maintenance or administration
@@ -163,32 +163,33 @@ With continuous automated testing benefits can include:
 - Enterprise plans come with a cost
 - Limited options for customization
 
-##TeamCity
+## TeamCity
 
- ###Advantages
+### Advantages
 - TeamCity provides a great integration with git, especially Bitbucket.
 - When a new code release (build) fails TeamCity has a great tool for investigation and troubleshooting.
 - TeamCity provides a user-friendly interface. While some technical knowledge is required to use TeamCity, the design helps simply things.
- ##Disadvantages
+
+### Disadvantages
 - Upgrading TeamCity is a long and manual process.
 - Java skills are needed to fully utilize TeamCity, although they are not necessary for basic or medium-level use.
 
-##GoCD
+## GoCD
 
-###ADvantages
+### Advantages
 - Easy Setup for deployment pipeline
 - Environment Variables for each step
 - Supports both Windows and Linux agent
 - Highly customizable
 
-##Disadvantages
+## Disadvantages
 - UI can be improved
 - Location for settings can be re-arranged
 - API for setting up pipeline
 
 
 
-#Introduction
+# Introduction
 GitLab is a web-based DevOps lifecycle tool that provides a Git-repository manager providing wiki, issue-tracking and CI/CD pipeline features, using an open-source license, developed by GitLab Inc.
 
 The code was originally written in Ruby, with some parts later rewritten in Go, initially as a source code management solution to collaborate with his team on software development. It later evolved to an integrated solution covering the software development life cycle, and then to the whole DevOps life cycle. The current technology stack includes Go, Ruby on Rails and Vue.js.
